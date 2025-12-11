@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Identify the sentence in active voice.",
+    "options": ["The ball was kicked by Tom.", "Tom kicked the ball.", "The ball is kicked by Tom."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Identify the sentence in passive voice.",
+    "options": ["Sara painted a picture.", "Sara is painting a picture.", "A picture was painted by Sara."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Choose the active voice sentence.",
+    "options": ["The homework was done by me.", "I did my homework.", "The homework is done by me."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Choose the passive voice sentence.",
+    "options": ["The lesson was explained by the teacher.", "The teacher explained the lesson.", "The teacher is explaining the lesson."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Identify the active voice sentence.",
+    "options": ["The cat was chased by the dog.", "The dog chased the cat.", "The cat is being chased by the dog."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Identify the passive voice sentence.",
+    "options": ["The dog chased the cat.", "The cat chased the dog.", "The cat was chased by the dog."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Which is in active voice?",
+    "options": ["The cake was baked by my mom.", "My mom baked the cake.", "The cake is being baked by my mom."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Which is in passive voice?",
+    "options": ["The gardener watered the plants.", "The plants were watered by the gardener.", "The gardener is watering the plants."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Active voice sentence:",
+    "options": ["The postman delivered the letters.", "The letters were delivered by the postman.", "The letters are being delivered by the postman."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Passive voice sentence:",
+    "options": ["The dog barked loudly.", "The loud noise scared the dog.", "The loud noise was made by the dog."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Identify the voice:<br> The book was written by the famous author.",
+    "options": ["Active", "Passive"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Identify the voice:<br> She read a story to her friends.",
+    "options": ["Active", "Passive"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Identify the voice:<br> A delicious cake was baked by my mother.",
+    "options": ["Active", "Passive"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Identify the voice:<br> The children played football in the park.",
+    "options": ["Active", "Passive"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Identify the voice:<br> I painted a picture yesterday.",
+    "options": ["Active", "Passive"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Identify the voice:<br> The wall was painted by the students.",
+    "options": ["Active", "Passive"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Identify the voice:<br> The homework was completed by Sara.",
+    "options": ["Active", "Passive"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Identify the voice:<br> The teacher explained the lesson clearly.",
+    "options": ["Active", "Passive"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Identify the voice:<br> The flowers were watered by the gardener.",
+    "options": ["Active", "Passive"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Identify the voice:<br> A new road was built by the workers.",
+    "options": ["Active", "Passive"],
+    "correct": 1
+  }
+]
